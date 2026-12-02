@@ -1,8 +1,11 @@
 {
-  "version": "1.7.3",
-  "release_date": "2026-11-30",
+  "version": "1.8.0",
+  "release_date": "2026-12-01",
   "download_url": "https://raw.githubusercontent.com/zipkiev/ZipAutoSwitcher-updates/main/ZipAutoSwitcher.exe",
-  "sha256": "0e91dd051001f87e78a64034e654f4a3b91860fa2fd10a4dee82f5a82ca7586f",
-  "size": "1809408",
-  "changelog": "Збереження першого слова з EN під час перевірки поля, додаткові способи читання курсора та повтор після затримки редактора. Компактні словники та спільні правила суржику. Збірка успішна; тести не запускалися на прохання користувача."
+  "sha256": "3ae420fc6524e4593a2788a5392c0023094fe8357a9d782a3caa30a6f59b44f5",
+  "size": "1904128",
+  "package_url": "https://raw.githubusercontent.com/zipkiev/ZipAutoSwitcher-updates/main/ZipAutoSwitcher_latest.zip",
+  "package_sha256": "c09b9103e9befcce19586e0ec7f5f9d3afd530bb2e452d1fe96b1c78b9dd9d5c",
+  "package_size": "7246973",
+  "changelog": "Виправлено перемикання з першого слова і серединну пунктуацію (he,hbrf / at[nedfyyz / / &), підключено вікно «Баги та пропозиції», покращено DPI-масштабування й англійську локалізацію, пошук і прокрутку буфера обміну, фоновий звук та автоматичне оновлення словників."
 }
