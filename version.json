@@ -1,11 +1,11 @@
 {
-  "version": "1.8.0",
-  "release_date": "2026-12-01",
+  "version": "1.8.2",
+  "release_date": "2026-12-17",
   "download_url": "https://raw.githubusercontent.com/zipkiev/ZipAutoSwitcher-updates/main/ZipAutoSwitcher.exe",
-  "sha256": "3ae420fc6524e4593a2788a5392c0023094fe8357a9d782a3caa30a6f59b44f5",
-  "size": "1904128",
+  "sha256": "c9680caeaceba0f802830d47149d41d5356ac5a28d92822d93001ff4ce5a0a68",
+  "size": "1161728",
   "package_url": "https://raw.githubusercontent.com/zipkiev/ZipAutoSwitcher-updates/main/ZipAutoSwitcher_latest.zip",
-  "package_sha256": "c09b9103e9befcce19586e0ec7f5f9d3afd530bb2e452d1fe96b1c78b9dd9d5c",
-  "package_size": "7246973",
-  "changelog": "Виправлено перемикання з першого слова і серединну пунктуацію (he,hbrf / at[nedfyyz / / &), підключено вікно «Баги та пропозиції», покращено DPI-масштабування й англійську локалізацію, пошук і прокрутку буфера обміну, фоновий звук та автоматичне оновлення словників."
+  "package_sha256": "6c7fd594cf9e49b0c172f143800f0fded6d5a671df0e6df93ec8f437cf226c58",
+  "package_size": "7043919",
+  "changelog": "Дві незалежні точки екрана на Ctrl+Alt+9 та Ctrl+Alt+0, без прив’язки до програми. Одразу клік, випадкова фраза й Enter; повтор типово через 180 секунд. Окремі зашифровані списки та інтервали, випадковий вибір без повтору рядка поспіль, повернення миші. Повторна комбінація зупиняє свою точку."
 }
